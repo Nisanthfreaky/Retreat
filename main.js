@@ -8,7 +8,7 @@ const data = [
     Paired with thoughtful technology, it ensures a lifestyle that
     never feels outdated.`,
 
-    image: "/Imgs/Room1.jpg"
+    image: "Imgs/Room1.jpg"
 },
 
 {
@@ -17,7 +17,7 @@ const data = [
     text: `Every home embraces sunlight and natural breeze,
     creating calm and comfort from dawn to dusk.`,
 
-    image: "/Imgs/Room2.jpg"
+    image: "Imgs/Room2.jpg"
 },
 
 {
@@ -26,7 +26,7 @@ const data = [
     text: `Each material is carefully chosen for durability,
     elegance, and graceful aging over time.`,
 
-    image: "/Imgs/img3.png"
+    image: "Imgs/img3.png"
 },
 
 {
@@ -35,7 +35,7 @@ const data = [
     text: `Designed with precision engineering and timeless
     craftsmanship to stand strong for future generations.`,
 
-    image: "/Imgs/Room1.jpg"
+    image: "Imgs/Room1.jpg"
 }
 
 ];
