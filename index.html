@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Retreat</title>
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Josefin+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <section class="hero" id="home">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="logo">The Retreat</div>
+
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About us</a></li>
+        <li><a href="#explore">Explore Retreat</a></li>
+        <li><a href="#blog">Blogs</a></li>
+      </ul>
+      <a href="#contact" class="contact-btn">
+  Contact
+</a>
+    </nav>
+
+    <!-- IMAGE -->
+    <img src="/Imgs/home.jpg" alt="House Image">
+
+    <!-- TEXT -->
+    <div class="hero-text">
+      <h1>
+        Where world-class engineering meets timeless design to create homes that stand for generations.
+      </h1>
+    </div>
+
+  </section>
+
+  <section class="quote-section" id="about">
+
+    <div class="quote-content">
+
+        <p class="small-title">DESIGN FOR LIFE</p>
+
+        <h1>
+            <span class="quote-mark">"</span>
+
+            Our guiding principle was that design is neither an intellectual
+            nor a material affair, but simply an integral part of the stuff of
+            life, necessary for everyone in a civilized society.
+
+            <span class="quote-mark end">"</span>
+        </h1>
+
+        <h2>WALTER GROPIUS</h2>
+
+        <p class="author-role">
+            ARCHITECT AND FOUNDER OF THE BAUHAUS
+        </p>
+
+    </div>
+
+</section>
+
+<section class="offer-section" id="explore">
+
+    <!-- LEFT SIDE -->
+    <div class="offer-sidebar">
+
+        <p class="offer-title">WHAT WE OFFER</p>
+
+        <button class="tab-btn active"
+            onclick="changeContent(0)">
+            Architecture Rooted in Time
+        </button>
+
+        <button class="tab-btn"
+            onclick="changeContent(1)">
+            Natural Flow & Light
+        </button>
+
+        <button class="tab-btn"
+            onclick="changeContent(2)">
+            Materials that carry Legacy
+        </button>
+
+        <button class="tab-btn"
+            onclick="changeContent(3)">
+            Crafted for Generations
+        </button>
+
+    </div>
+
+    <!-- RIGHT SIDE -->
+    <div class="offer-content">
+
+        <h1 id="mainTitle">
+            Architecture Rooted in Time
+        </h1>
+
+        <p id="mainText">
+            Timeless in every sense—our architecture reflects a classic
+            aesthetic, blending natural tones and enduring design principles.
+            Paired with thoughtful technology, it ensures a lifestyle that
+            never feels outdated.
+        </p>
+
+        <img id="mainImage"
+            src="/Imgs/Room1.jpg"
+            alt="Room Image">
+
+    </div>
+
+</section>
+
+<section class="section">
+
+  <div class="bg-shape"></div>
+  <div class="bg-line"></div>
+
+  <div class="container">
+
+    <!-- Tabs -->
+    <div class="tabs">
+      <button class="tab active" data-tab="furnished">
+        Furnished Apartment
+      </button>
+
+      <button class="tab" data-tab="semi">
+        Semi-Furnished Apartment
+      </button>
+    </div>
+
+    <!-- Content -->
+    <div class="content">
+
+      <div class="left-content">
+
+        <p class="label">
+          CRAFTED OR CUSTOM-CREATED
+        </p>
+
+        <h1 class="heading">
+          Serenity on multiple levels
+        </h1>
+
+        <p class="description">
+          Step into a beautifully furnished home or bring your own vision
+          to life—either way, it’s made to feel like yours.
+        </p>
+
+      </div>
+
+      <!-- Arrows -->
+      <div class="arrows">
+
+        <button class="arrow-btn" id="prevBtn">
+          &#8249;
+        </button>
+
+        <button class="arrow-btn" id="nextBtn">
+          &#8250;
+        </button>
+
+      </div>
+
+    </div>
+
+    <!-- Gallery -->
+    <div class="gallery" id="gallery"></div>
+
+  </div>
+
+</section>
+
+<section class="amenities-section" id="blog">
+
+    <div class="map-bg"></div>
+
+    <div class="amenities-container">
+
+        <h2 class="amenities-title">
+            Spaces that serve, inspire, and delight
+        </h2>
+
+        <p class="amenities-description">
+            Step into a world where comfort meets culture, and every detail is shaped for refined living.
+            At The Retreat, each apartment for rent offers more than just a place to stay — it opens
+            the door to thoughtfully integrated amenities designed to enrich your daily life with ease,
+            elegance, and meaning.
+        </p>
+
+        <!-- Amenities List -->
+
+        <div class="amenities-list">
+
+            <div class="amenity-column">
+                <p>SkyDome Lounge</p>
+                <p>Lobby Lounge</p>
+                <p>Power Backup & Lift Access</p>
+            </div>
+
+            <div class="amenity-column">
+                <p>Elevate: The Fitness Studio</p>
+                <p>Tamil Heritage Kids Zone</p>
+                <p>AC for Effortless Living</p>
+            </div>
+
+            <div class="amenity-column">
+                <p>Nature’s Pathway Garden</p>
+                <p>Personalized Mailboxes</p>
+                <p>Secure Basement Parking</p>
+            </div>
+
+        </div>
+
+        <!-- Gallery -->
+
+        <div class="amenities-gallery">
+
+            <div class="amenity-card">
+                <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop" alt="">
+            </div>
+
+            <div class="amenity-card">
+                <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?q=80&w=1200&auto=format&fit=crop" alt="">
+            </div>
+
+            <div class="amenity-card">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop" alt="">
+            </div>
+
+            <div class="amenity-card">
+                <img src="https://images.unsplash.com/photo-1416331108676-a22ccb276e35?q=80&w=1200&auto=format&fit=crop" alt="">
+            </div>
+
+            <div class="amenity-card">
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop" alt="">
+            </div>
+
+            <div class="amenity-card">
+                <img src="https://images.unsplash.com/photo-1460317442991-0ec209397118?q=80&w=1200&auto=format&fit=crop" alt="">
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="faq-section">
+
+    <h1 class="faq-title">FAQ</h1>
+
+    <!-- FAQ 1 -->
+    <div class="faq-item active">
+
+      <button class="faq-question">
+        What types of apartments are available for rent at The Retreat?
+        <span class="icon">+</span>
+      </button>
+
+      <div class="faq-answer">
+        <p>
+          At The Retreat, we offer luxurious and spacious 2 & 3 BHK apartments designed for comfortable and modern living. We have fully furnished apartments too.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- FAQ 2 -->
+    <div class="faq-item">
+
+      <button class="faq-question">
+        What kind of security and safety measures are in place at The Retreat?
+        <span class="icon">+</span>
+      </button>
+
+      <div class="faq-answer">
+        <p>
+          Your safety and security are our top priorities. The Retreat is a gated community with 24/7 security personnel and surveillance systems to provide a safe and secure living environment.
+        </p>
+      </div>
+
+    </div>
+
+    <!-- FAQ 3 -->
+    <div class="faq-item">
+
+      <button class="faq-question">
+        Is The Retreat suitable for families?
+        <span class="icon">+</span>
+      </button>
+
+      <div class="faq-answer">
+        <p>
+          Yes, The Retreat is an ideal choice for families. Our spacious 2 & 3 BHK apartments provide ample room for comfortable family living, and the proximity to schools and a safe, gated community environment make it a family-friendly residence.
+        </p>
+      </div>
+
+    </div>
+
+  </section>
+
+
+   <section class="contact-section">
+
+    <!-- LEFT IMAGE -->
+    <div class="image-box">
+      <img src="/Imgs/footer.jpg" alt="Luxury Property">
+    </div>
+
+    <!-- RIGHT CONTENT -->
+    <div class="content-box">
+
+      <span class="mini-title">LET'S MAKE IT HAPPEN</span>
+
+      <h1>
+        Your Journey to Better Living <br>
+        Starts Here
+      </h1>
+
+      <p>
+        Schedule your personalized tour today and discover the elegance of The Retreat in Coimbatore
+      </p>
+
+      <!-- FORM -->
+      <form id="contactForm">
+
+        <input 
+          type="text" 
+          id="name"
+          placeholder="FULL NAME"
+          required
+        >
+
+        <div class="row">
+
+          <input 
+            type="email" 
+            id="email"
+            placeholder="EMAIL ADDRESS"
+            required
+          >
+
+          <input 
+            type="tel" 
+            id="phone"
+            placeholder="PHONE NUMBER"
+            required
+          >
+
+        </div>
+
+        <textarea 
+          id="message"
+          placeholder="ANY OTHER INFO"
+        ></textarea>
+
+        <button type="submit">
+          Submit
+        </button>
+
+      </form>
+
+      <!-- SUCCESS MESSAGE -->
+      <div id="successMessage"></div>
+
+    </div>
+
+  </section>
+
+  <footer class="footer" id="contact">
+
+    <div class="footer-container">
+
+      <!-- LEFT -->
+      <div class="footer-column">
+
+        <h2>QUICK LINKS</h2>
+
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#explore">Explore Retreat</a></li>
+          <li><a href="#blog">Blogs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+      </div>
+
+      <!-- CENTER -->
+      <div class="footer-column center-column">
+
+        <h2>CONTACT US</h2>
+
+        <div class="contact-buttons">
+
+          <!-- EMAIL -->
+          <a href="mailto:info@theretreat.com" class="footer-btn">
+            EMAIL
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+          <!-- MAP -->
+          <a 
+            href="https://maps.google.com" 
+            target="_blank"
+            class="footer-btn"
+          >
+            OPEN MAP
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+          <!-- CALL -->
+          <a href="tel:+919876543210" class="footer-btn">
+            CALL US
+            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+          </a>
+
+        </div>
+
+        <!-- FOLLOW -->
+        <div class="follow-section">
+
+          <h2>FOLLOW US</h2>
+
+          <div class="social-icons">
+
+            <!-- FACEBOOK -->
+            <a 
+              href="https://facebook.com" 
+              target="_blank"
+              class="social-icon"
+            >
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+
+            <!-- INSTAGRAM -->
+            <a 
+              href="https://instagram.com" 
+              target="_blank"
+              class="social-icon"
+            >
+              <i class="fa-brands fa-instagram"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT -->
+      <div class="footer-column right-column">
+
+        <h2>OTHER LINKS</h2>
+
+        <ul>
+          <li>
+            <a href="https://minthomes.com" target="_blank">
+              MintHomes
+            </a>
+          </li>
+
+          <li>
+            <a href="https://rajcorp.com" target="_blank">
+              Raj Development Corporation
+            </a>
+          </li>
+        </ul>
+
+        <!-- BUTTON -->
+        <a href="contact.html" class="visit-btn">
+          Book your Free Visit
+        </a>
+
+      </div>
+
+    </div>
+
+    <!-- COPYRIGHT -->
+    <div class="copyright">
+      Copyright© 2025 The Retreat by MintHomes &nbsp; All rights reserved
+    </div>
+
+  </footer>
+<script src="main.js"></script>
+</body>
+</html>
